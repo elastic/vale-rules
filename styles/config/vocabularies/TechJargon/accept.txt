@@ -58,6 +58,8 @@
 (?i)dn
 (?i)dns
 (?i)docinfo
+(?i)docset
+(?i)docsets
 (?i)dockerfile
 (?i)downsampled
 (?i)downsampling
@@ -183,6 +185,7 @@
 (?i)recoverability
 (?i)recordsets
 (?i)reindex
+(?i)reindexes
 (?i)reindexed
 (?i)reindexing
 (?i)requeued
@@ -225,6 +228,7 @@
 (?i)subsecond
 (?i)subtechnique
 (?i)subtree
+(?i)subqueries
 (?i)sudo
 (?i)symbolizer
 (?i)syscall
