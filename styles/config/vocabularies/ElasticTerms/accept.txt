@@ -9,6 +9,7 @@
 (?i)Dashboard
 (?i)Discover
 (?i)Discuss
+(?i)ecloud
 (?i)Endpoint
 (?i)Forwarder
 (?i)Graph

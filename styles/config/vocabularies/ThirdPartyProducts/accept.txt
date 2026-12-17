@@ -1,11 +1,13 @@
 (?i)codec
 (?i)codecs
+(?i)dbeaver
 (?i)digitalocean
 (?i)journald
 (?i)k8s
 (?i)kubelet
 (?i)log4j2
 (?i)macOS
+(?i)ngrok
 (?i)pcap
 (?i)pytest
 (?i)ssdeep
@@ -15,6 +17,7 @@
 Aerospike
 Aironet
 Akamai
+Alertmanager
 Alibaba
 Anomali
 Ansible
@@ -44,6 +47,7 @@ CloudWatch
 ClusterRole
 ConfigMap
 containerd
+Contentstack
 Couchbase
 CronJob
 CrowdStrike
@@ -59,6 +63,7 @@ Cybersixgill
 CyberArk
 Darktrace
 Darkfeed
+Databricks
 Datadog
 Dataflow
 (?i)dataproc
@@ -82,6 +87,8 @@ Falcosidekick
 Fargate
 Fastify
 (?i)firehose
+Figma
+Firecrawl
 Fireware
 (?i)firestore
 (?i)frontdoor
@@ -97,6 +104,7 @@ Google Cloud Storage
 Google Kubernetes Engine
 Gemfire
 Gradle
+Grafana
 Graphtastic
 (?i)guardduty
 HAProxy
@@ -118,6 +126,7 @@ JA3
 Jaeger
 Jamf
 Javalin
+Jev
 Jina
 Jira
 Joda
@@ -168,6 +177,7 @@ Microsoft Azure
 Nagios
 (?i)namenode
 (?i)nats
+Netavark
 NetFlow
 Netscaler
 Netskope
@@ -184,6 +194,7 @@ NuGet
 Nvidia
 Okta
 (?i)openai
+Ollama
 Opsgenie
 Oniguruma
 OpenAPI
@@ -208,6 +219,8 @@ Prisma
 Px
 Proofpoint
 Prometheus
+PyTorch
+Qlik
 Qualys
 RabbitMQ
 Rackspace
@@ -219,6 +232,7 @@ RetriBERT
 Riak
 Riemann
 RoBERTa
+Rootly
 Rubrik
 RPUSH
 S3
@@ -246,9 +260,12 @@ Swimlane
 Sysdig
 Sysmon
 Tanium
+Tavily
 Tenable
 Tencent
 Terraform
+Tika
+Trello
 Tychon
 Thycotic
 Thymeleaf
@@ -264,6 +281,7 @@ Uniflow
 (?i)uwsgi
 Varonis
 Vectra
+Vite
 Wireshark
 WordPiece
 Vue
@@ -275,6 +293,7 @@ Zeek
 YARA
 (?i)yara
 (?i)zeromq
+Zendesk
 Zero Trust
 (?i)postgres
 (?i)cloudrun
