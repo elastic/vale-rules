@@ -1,6 +1,5 @@
 (?i)codec
 (?i)codecs
-(?i)dbeaver
 (?i)digitalocean
 (?i)journald
 (?i)k8s
@@ -64,6 +63,7 @@ CyberArk
 Darktrace
 Darkfeed
 Databricks
+DBeaver
 Datadog
 Dataflow
 (?i)dataproc
