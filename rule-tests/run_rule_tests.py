@@ -192,6 +192,14 @@ def main() -> int:
         [],
     )
 
+    product_name_alerts = run_vale(DEFAULT_CONFIG, FIXTURES / "product-names.md")
+    assert_rule_matches(
+        "product names containing a flagged word are ignored",
+        product_name_alerts,
+        "Elastic.DeviceAgnosticism",
+        [(2, "Tap")],
+    )
+
     with tempfile.TemporaryDirectory() as tmp:
         spelling_alerts = run_vale(
             spelling_config(Path(tmp)),
