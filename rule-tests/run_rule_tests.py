@@ -194,7 +194,7 @@ def main() -> int:
 
     product_name_alerts = run_vale(DEFAULT_CONFIG, FIXTURES / "product-names.md")
     assert_rule_matches(
-        "product names containing a flagged word are ignored",
+        "the acronym TAP is ignored, but Tap is still flagged",
         product_name_alerts,
         "Elastic.DeviceAgnosticism",
         [(2, "Tap")],
