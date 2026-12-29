@@ -151,6 +151,16 @@ def spelling_config(tmp_dir: Path) -> Path:
     return config
 
 
+def default_spelling_config(tmp_dir: Path) -> Path:
+    # The repo config with spelling on, as repos enable it through .vale-overrides.ini.
+    config = tmp_dir / "default-spelling.vale.ini"
+    text = DEFAULT_CONFIG.read_text(encoding="utf-8")
+    text = text.replace("StylesPath = styles", f"StylesPath = {REPO_ROOT / 'styles'}", 1)
+    text = text.replace("Elastic.Spelling = NO", "Elastic.Spelling = YES", 1)
+    config.write_text(text, encoding="utf-8")
+    return config
+
+
 def main() -> int:
     asserted_rules: set[str] = set()
 
@@ -192,11 +202,30 @@ def main() -> int:
         [],
     )
 
+    metadata_alerts = run_vale(DEFAULT_CONFIG, FIXTURES / "ignored-metadata.md")
+    assert_rule_matches(
+        "tab :sync: keys stay unlinted",
+        metadata_alerts,
+        "Elastic.WordChoice",
+        [(19, "launch")],
+    )
+
     with tempfile.TemporaryDirectory() as tmp:
         spelling_alerts = run_vale(
             spelling_config(Path(tmp)),
             FIXTURES / "spelling-cloud-regions.md",
         )
+        metadata_spelling_alerts = run_vale(
+            default_spelling_config(Path(tmp)),
+            FIXTURES / "ignored-metadata.md",
+        )
+
+    assert_rule_matches(
+        "YAML url: values stay unlinted",
+        metadata_spelling_alerts,
+        "Elastic.Spelling",
+        [(21, "Gatewaty")],
+    )
 
     assert_rule_matches(
         "cloud-region spelling vocabulary",
