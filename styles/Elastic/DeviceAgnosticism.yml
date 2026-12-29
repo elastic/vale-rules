@@ -3,6 +3,9 @@ message: "Use device-agnostic language when possible. Use '%s' instead of '%s'."
 link: https://www.elastic.co/docs/contribute-docs/style-guide/accessibility#accessibility-guidelines
 level: suggestion
 ignorecase: true
+# Skip the acronym TAP, as in Proofpoint TAP. Exceptions are case-sensitive, so "Tap" is still flagged.
+exceptions:
+  - TAP
 action:
   name: replace
 swap:

@@ -210,6 +210,14 @@ def main() -> int:
         [(19, "launch")],
     )
 
+    product_name_alerts = run_vale(DEFAULT_CONFIG, FIXTURES / "product-names.md")
+    assert_rule_matches(
+        "the acronym TAP is ignored, but Tap is still flagged",
+        product_name_alerts,
+        "Elastic.DeviceAgnosticism",
+        [(2, "Tap")],
+    )
+
     with tempfile.TemporaryDirectory() as tmp:
         spelling_alerts = run_vale(
             spelling_config(Path(tmp)),
